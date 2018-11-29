@@ -73,9 +73,15 @@ Here's a few instructions to quickly get started with ChartJs.Blazor
 
 6. Run the Blazor app and marvel at the beauty of ChartJs.Blazor.
 
+Hint: Say you want to add some Javascript handlers. Put your Javascript file in the wwwroot folder and reference the Javascript file in the index.html, like you did in step 4. Look at one of the "Legend" samples.
+
+Hint: Here's a super easy Bubble Chart sample: https://github.com/mariusmuntean/ChartJs.Blazor/tree/master/samples/Demo1/NuGet.Demo1
+
 **Pro Tip**: currently the chart might disappear if you navigate away from it and then come back. My remedy is to just call the chart's `Reload()` method in the page's `OnAfterRender()` method. A PR that fixes this permanently would make me very happy.
 
-**Pro Tip 2**: Read the Chart.Js documentation to understand how each chart works. Here's the link: 
+**Pro Tip 2**: Read the Chart.Js documentation to understand how each chart works. Here's the link: https://www.chartjs.org/docs/latest/charts/line.html
 
 **Pro Tip 3**(Shameless plug :D ): did you know that I took it upon myself to host the samples project just for you? You can play with the JSON shown under each chart and watch the chart update. I even bought a domain. Here you go: https://www.iheartblazor.com/
+
+
 
