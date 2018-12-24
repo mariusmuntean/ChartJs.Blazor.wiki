@@ -9,7 +9,8 @@ Here's a few instructions to quickly get started with ChartJs.Blazor
 4. Add the following lines to _wwwroot/**index.html**_ (in the body tag):
 
     _it is perfectly fine to reference bootstrap-native.min.js from a CDN, but I'm referencing it from wwwroot_
-    `<script src="css/bootstrap/bootstrap-native.min.js"></script>`
+    
+`<script src="css/bootstrap/bootstrap-native.min.js"></script>`
     `<script src="//cdnjs.cloudflare.com/ajax/libs/Chart.js/2.7.2/Chart.min.js"></script>`
     `<link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/styles/default.min.css">`
     `<script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.12.0/highlight.min.js"></script>`
