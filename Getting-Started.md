@@ -19,7 +19,7 @@ Here's a few instructions to quickly get started with ChartJs.Blazor
 
 5.1 In one of your pages, create one of the supported charts by adding this line anywhere (but outside the @functions block): `<ChartJsBubbleChart ref="bubbleChartJs" Config="@bubbleChartConfig" Width="600" Height="300"/>`
 
-5.2 Give your chart some data to display. All chats have a type safe Config property which is used to configure the chart and to provide the data to display. A good place to do this is the `OnInit()` method. Here's a Config example:
+5.2. Give your chart some data to display. All chats have a type safe Config property which is used to configure the chart and to provide the data to display. A good place to do this is the `OnInit()` method. Here's a Config example:
 
         bubbleChartConfig = bubbleChartConfig ?? new BubbleChartConfig
         {
